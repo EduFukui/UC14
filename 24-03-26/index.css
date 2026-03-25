@@ -1,0 +1,70 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f3f4f6;
+  color: #111;
+}
+main {
+  max-width: 960px;
+  margin: auto;
+  padding: 2rem;
+}
+.landing {
+  text-align: center;
+}
+.landing img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin: 1rem 0;
+}
+.card {
+  background: white;
+  max-width: 420px;
+}
+label {
+  display: block;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.btn {
+  background: #1d4ed8;
+  color: white;
+}
+.btn:hover {
+  background: #1e40af;
+}
+
+.home .galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.home .galeria div {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+  text-align: center;
+}
+.home .galeria img {
+  width: 100%;
+  display: block;
+}
+.home .galeria span {
+  display: block;
+  padding: 0.5rem;
+  font-weight: 600;
+}
